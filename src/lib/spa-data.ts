@@ -78,7 +78,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "The Filipino art of hilot uses slow, intentional strokes with warmed virgin coconut oil to release deep-seated tension. Our therapists are trained in the traditional upward stroke method — working with the body's natural flow to encourage circulation and restoration. This is not a routine massage; it is a practice rooted in centuries of Filipino healing.",
         duration: 60,
         price: 1800,
-        image: "/images/hilot-massage.png",
+        image: "/spa/images/hilot-massage.png",
         benefits: [
           "Deep muscle tension release",
           "Improved circulation",
@@ -95,7 +95,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "The full hilot experience with additional time for focused work on areas of chronic holding. The extended session allows your therapist to work more deeply through layers of tension, particularly in the shoulders, lower back, and legs.",
         duration: 90,
         price: 2500,
-        image: "/images/hilot-massage.png",
+        image: "/spa/images/hilot-massage.png",
         benefits: [
           "Extended deep tissue work",
           "Targeted tension release",
@@ -109,7 +109,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "Direct, firm pressure applied to specific areas of chronic tension. Your therapist will work with you to identify problem areas and apply targeted techniques to release adhesions and restore range of motion. Communication is encouraged throughout — this is collaborative work.",
         duration: 60,
         price: 1600,
-        image: "/images/deep-tissue.png",
+        image: "/spa/images/deep-tissue.png",
         benefits: [
           "Targeted tension relief",
           "Improved mobility",
@@ -124,7 +124,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "Extended deep tissue session for comprehensive work across multiple areas of tension.",
         duration: 90,
         price: 2200,
-        image: "/images/deep-tissue.png",
+        image: "/spa/images/deep-tissue.png",
         benefits: [
           "Comprehensive tension relief",
           "Multi-area focused work",
@@ -139,7 +139,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "A bespoke session that begins with a brief consultation about how your body feels today. Your therapist then draws from hilot, Swedish, and myofascial techniques to create a treatment that is entirely yours. No two sessions are the same — because no two days in your body are the same.",
         duration: 60,
         price: 1900,
-        image: "/images/treatment-room.png",
+        image: "/spa/images/treatment-room.png",
         benefits: [
           "Fully customized approach",
           "Multi-technique blend",
@@ -155,7 +155,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "Extended bespoke session with additional time for your therapist to work through complex tension patterns.",
         duration: 90,
         price: 2600,
-        image: "/images/treatment-room.png",
+        image: "/spa/images/treatment-room.png",
         benefits: [
           "Extended customized work",
           "Deeper tension resolution",
@@ -169,7 +169,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "Smooth, heated bamboo sticks are rolled and pressed along muscle lines, providing a unique combination of deep pressure and broad surface contact. The warmth penetrates deeply while the rolling action helps release fascial adhesions. Particularly effective for tight calves, IT band, and back tension.",
         duration: 60,
         price: 1700,
-        image: "/images/bamboo-stones.png",
+        image: "/spa/images/bamboo-stones.png",
         benefits: [
           "Deep penetrating warmth",
           "Fascial release",
@@ -183,7 +183,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "Gentle, supportive massage designed specifically for expecting mothers. Side-lying positioning with full pillow support ensures comfort and safety. Focus areas include lower back, hips, and swollen legs. Available from the second trimester onward with clearance from your OB-GYN.",
         duration: 60,
         price: 1800,
-        image: "/images/spa-experience.png",
+        image: "/spa/images/spa-experience.png",
         benefits: [
           "Safe for expecting mothers",
           "Lower back and hip relief",
@@ -205,7 +205,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "Deep hydration and barrier repair for skin that has been exposed to Metro Manila's heat, pollution, and air conditioning. Double cleanse, enzymatic exfoliation, intensive mask, and sealed with a protective moisture complex. Includes neck and shoulder massage.",
         duration: 60,
         price: 2200,
-        image: "/images/facial-treatment.png",
+        image: "/spa/images/facial-treatment.png",
         benefits: [
           "Deep hydration",
           "Barrier repair",
@@ -220,7 +220,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "Extended restorative facial with added LED therapy and extra massage time for comprehensive skin recovery.",
         duration: 90,
         price: 2800,
-        image: "/images/facial-treatment.png",
+        image: "/spa/images/facial-treatment.png",
         benefits: [
           "LED light therapy included",
           "Extended massage",
@@ -234,7 +234,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "High-concentration vitamin C treatment to address uneven tone and dullness from sun exposure. Professional-grade L-ascorbic acid is applied in layers, followed by a brightening mask and SPF finish. Visible luminosity improvement after one session.",
         duration: 60,
         price: 2400,
-        image: "/images/facial-treatment.png",
+        image: "/spa/images/facial-treatment.png",
         benefits: [
           "Uneven tone correction",
           "Sun damage repair",
@@ -249,7 +249,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "Our non-invasive facial contouring treatment combines buccal massage (intra-oral release of jaw tension), Gua Sha sculpting, and microcurrent stimulation. The result is a visible lift and definition that improves with regular sessions. Includes shoulder and décolleté work.",
         duration: 75,
         price: 3200,
-        image: "/images/facial-treatment.png",
+        image: "/spa/images/facial-treatment.png",
         benefits: [
           "Non-invasive lifting",
           "Jaw tension release",
@@ -264,7 +264,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "Deep-cleansing facial designed for men's thicker skin and specific concerns — razor irritation, larger pores, and oil regulation. Includes extractions if needed, a cooling mask, and quick shoulder release.",
         duration: 60,
         price: 1800,
-        image: "/images/facial-treatment.png",
+        image: "/spa/images/facial-treatment.png",
         benefits: [
           "Deep pore cleansing",
           "Razor burn relief",
@@ -287,7 +287,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "A full-body exfoliation using finely ground Philippine coffee beans blended with virgin coconut oil and raw sugar. The caffeine stimulates circulation while the coconut oil deeply nourishes. Finished with a warm shower and body hydration. Leaves skin remarkably soft — the kind of result that makes you look down and think, is that my skin?",
         duration: 60,
         price: 2000,
-        image: "/images/body-scrub.png",
+        image: "/spa/images/body-scrub.png",
         benefits: [
           "Full-body exfoliation",
           "Circulation stimulation",
@@ -302,7 +302,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "Mineral-rich volcanic clay from the Philippine archipelago is warmed and applied to the full body. The clay draws out impurities while its mineral content — magnesium, calcium, and silica — is absorbed through the skin. You're wrapped in warm linens while the clay works, followed by a gentle rinse and hydration. Deeply purifying.",
         duration: 75,
         price: 2600,
-        image: "/images/clay-wrap.png",
+        image: "/spa/images/clay-wrap.png",
         benefits: [
           "Deep purification",
           "Mineral absorption",
@@ -316,7 +316,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "A traditional Filipino herbal steam using fresh lagundi, tanglad, and sambong leaves. The warm steam opens pores and respiratory passages while the medicinal herbs work to clear congestion and relax tight muscles. Often added before a massage to prepare the body for deeper work.",
         duration: 30,
         price: 800,
-        image: "/images/spa-products.png",
+        image: "/spa/images/spa-products.png",
         benefits: [
           "Respiratory clearing",
           "Pore opening",
@@ -338,7 +338,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "Therapeutic foot and lower leg massage that goes beyond relaxation. Addresses plantar fascia tension, arch fatigue, and calf tightness — the specific complaints of anyone who walks on concrete or stands for work. Includes warm towel compress and targeted pressure work.",
         duration: 60,
         price: 1200,
-        image: "/images/foot-treatment.png",
+        image: "/spa/images/foot-treatment.png",
         benefits: [
           "Plantar fascia relief",
           "Arch and calf recovery",
@@ -352,7 +352,7 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
           "Conditioning treatment for hands that work hard. Cuticle care, nail shaping, hand massage, and moisturizing mask. Choose from our neutral polish collection or go bare — we won't judge.",
         duration: 45,
         price: 900,
-        image: "/images/spa-products.png",
+        image: "/spa/images/spa-products.png",
         benefits: [
           "Cuticle and nail health",
           "Hand conditioning",
@@ -394,7 +394,7 @@ export const SPA_PACKAGES: SpaPackage[] = [
     ],
     duration: "2 hours 30 min",
     price: 3800,
-    image: "/images/hilot-massage.png",
+    image: "/spa/images/hilot-massage.png",
   },
   {
     id: "ginhawa",
@@ -411,7 +411,7 @@ export const SPA_PACKAGES: SpaPackage[] = [
     ],
     duration: "3 hours",
     price: 4800,
-    image: "/images/body-scrub.png",
+    image: "/spa/images/body-scrub.png",
     isPopular: true,
   },
   {
@@ -430,7 +430,7 @@ export const SPA_PACKAGES: SpaPackage[] = [
     ],
     duration: "4 hours 30 min",
     price: 6500,
-    image: "/images/relaxation-lounge.png",
+    image: "/spa/images/relaxation-lounge.png",
   },
   {
     id: "galing",
@@ -450,7 +450,7 @@ export const SPA_PACKAGES: SpaPackage[] = [
     ],
     duration: "Full day",
     price: 9800,
-    image: "/images/hero-interior.png",
+    image: "/spa/images/hero-interior.png",
   },
 ];
 
@@ -473,7 +473,7 @@ export const TEAM: TeamMember[] = [
     role: "Spa Director",
     bio: "Maria opened ANILA in 2019 after twelve years in wellness hospitality — first at a resort spa in Palawan, then as operations head at a premium day spa in Makati. She holds certifications in spa management from Cornell and CIBTAC. Her vision for ANILA was simple: a space in the city that doesn't feel like the city, staffed by therapists who are true practitioners, not just service providers.",
     specialties: ["Operations", "Guest Experience", "Brand Development"],
-    image: "/images/therapist-4.png",
+    image: "/spa/images/therapist-4.png",
     yearsExperience: 15,
   },
   {
@@ -482,7 +482,7 @@ export const TEAM: TeamMember[] = [
     role: "Lead Therapist",
     bio: "Rosa grew up watching her lola practice hilot in their province in Quezon. She formalized her training at the Philippine Institute of Traditional and Alternative Health Care, then spent six years at a wellness retreat in Cebu before joining ANILA at its opening. She leads our hilot program and trains every new therapist in the traditional techniques that form our foundation.",
     specialties: ["Hilot", "Deep Tissue", "Traditional Filipino Healing"],
-    image: "/images/therapist-1.png",
+    image: "/spa/images/therapist-1.png",
     yearsExperience: 10,
   },
   {
@@ -495,7 +495,7 @@ export const TEAM: TeamMember[] = [
       "Signature Lift",
       "Microcurrent Therapy",
     ],
-    image: "/images/therapist-2.png",
+    image: "/spa/images/therapist-2.png",
     yearsExperience: 8,
   },
   {
@@ -504,7 +504,7 @@ export const TEAM: TeamMember[] = [
     role: "Senior Therapist",
     bio: "David brings a sports therapy background to ANILA. A licensed physical therapist who transitioned to spa work, he understands the body mechanically as well as intuitively. His deep tissue and warm bamboo sessions are particularly sought after by clients with athletic or desk-work strain. He also leads our pre-natal program.",
     specialties: ["Deep Tissue", "Warm Bamboo", "Pre-Natal", "Sports Recovery"],
-    image: "/images/therapist-3.png",
+    image: "/spa/images/therapist-3.png",
     yearsExperience: 7,
   },
   {
@@ -513,7 +513,7 @@ export const TEAM: TeamMember[] = [
     role: "Therapist",
     bio: "Ana trained at the Asian Academy of Massage and joined ANILA after three years at a premium spa in Alabang. She has a natural talent for reading tension patterns and adjusting pressure intuitively. Clients frequently describe her sessions as 'exactly what I didn't know I needed.' She specializes in our bespoke Anila Massage.",
     specialties: ["Anila Massage", "Swedish", "Aromatherapy"],
-    image: "/images/therapist-2.png",
+    image: "/spa/images/therapist-2.png",
     yearsExperience: 5,
   },
   {
@@ -522,7 +522,7 @@ export const TEAM: TeamMember[] = [
     role: "Therapist",
     bio: "James came to spa work through an unexpected path — a background in nursing that gave him a deep understanding of anatomy and circulation. He completed his massage certification while working as a nurse, then made the full transition. His clinical precision combined with genuine warmth makes him especially effective for therapeutic-focused sessions.",
     specialties: ["Therapeutic Massage", "Foot Restoration", "Hilot"],
-    image: "/images/therapist-3.png",
+    image: "/spa/images/therapist-3.png",
     yearsExperience: 4,
   },
 ];
@@ -726,7 +726,7 @@ export const JOURNAL_ENTRIES: JournalEntry[] = [
     readTime: "5 min read",
     date: "May 14, 2025",
     author: "Maria Santos",
-    image: "/images/hilot-massage.png",
+    image: "/spa/images/hilot-massage.png",
   },
   {
     id: "j2",
@@ -745,7 +745,7 @@ export const JOURNAL_ENTRIES: JournalEntry[] = [
     readTime: "4 min read",
     date: "May 2, 2025",
     author: "Camille Reyes",
-    image: "/images/facial-treatment.png",
+    image: "/spa/images/facial-treatment.png",
   },
   {
     id: "j3",
@@ -763,7 +763,7 @@ export const JOURNAL_ENTRIES: JournalEntry[] = [
     readTime: "6 min read",
     date: "April 22, 2025",
     author: "Camille Reyes",
-    image: "/images/body-scrub.png",
+    image: "/spa/images/body-scrub.png",
   },
   {
     id: "j4",
@@ -782,7 +782,7 @@ export const JOURNAL_ENTRIES: JournalEntry[] = [
     readTime: "4 min read",
     date: "April 8, 2025",
     author: "Maria Santos",
-    image: "/images/relaxation-lounge.png",
+    image: "/spa/images/relaxation-lounge.png",
   },
   {
     id: "j5",
@@ -800,7 +800,7 @@ export const JOURNAL_ENTRIES: JournalEntry[] = [
     readTime: "5 min read",
     date: "March 26, 2025",
     author: "Maria Santos",
-    image: "/images/spa-products.png",
+    image: "/spa/images/spa-products.png",
   },
   {
     id: "j6",
@@ -819,7 +819,7 @@ export const JOURNAL_ENTRIES: JournalEntry[] = [
     readTime: "5 min read",
     date: "March 12, 2025",
     author: "David Mendoza",
-    image: "/images/deep-tissue.png",
+    image: "/spa/images/deep-tissue.png",
   },
 ];
 

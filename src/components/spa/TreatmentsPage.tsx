@@ -473,10 +473,10 @@ export function TreatmentsPage() {
       {/* Editorial Image Strip with parallax and hover overlay */}
       <section className="grid grid-cols-2 lg:grid-cols-4 gap-1">
         {[
-          { src: "/images/hilot-massage.png", alt: "Hilot massage treatment", label: "Hilot" },
-          { src: "/images/facial-treatment.png", alt: "Facial treatment", label: "Facial" },
-          { src: "/images/body-scrub.png", alt: "Body scrub treatment", label: "Body" },
-          { src: "/images/bamboo-stones.png", alt: "Warm bamboo massage", label: "Bamboo" },
+          { src: "/spa/images/hilot-massage.png", alt: "Hilot massage treatment", label: "Hilot" },
+          { src: "/spa/images/facial-treatment.png", alt: "Facial treatment", label: "Facial" },
+          { src: "/spa/images/body-scrub.png", alt: "Body scrub treatment", label: "Body" },
+          { src: "/spa/images/bamboo-stones.png", alt: "Warm bamboo massage", label: "Bamboo" },
         ].map((img, i) => (
           <motion.div
             key={i}

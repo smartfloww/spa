@@ -374,7 +374,7 @@ export function GiftCardModal({ open, onClose, initialDenomination }: GiftCardMo
             {/* Footer image strip */}
             <div className="aspect-[16/4] relative overflow-hidden">
               <Image
-                src="/images/spa-products.png"
+                src="/spa/images/spa-products.png"
                 alt="ANILA spa products"
                 fill
                 className="object-cover"

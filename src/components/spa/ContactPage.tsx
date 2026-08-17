@@ -387,7 +387,7 @@ export function ContactPage() {
       <section className="mt-12">
         <div className="aspect-[21/9] sm:aspect-[21/7] relative overflow-hidden">
           <Image
-            src="/images/building-exterior.png"
+            src="/spa/images/building-exterior.png"
             alt="One Bonifacio High Street, BGC - ANILA location"
             fill
             className="object-cover"

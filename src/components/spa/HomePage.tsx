@@ -235,7 +235,7 @@ export function HomePage() {
           style={{ transform: prefersReducedMotion ? undefined : `translateY(${heroOffset}px)`, willChange: prefersReducedMotion ? undefined : "transform" }}
         >
           <Image
-            src="/images/hero-interior.png"
+            src="/spa/images/hero-interior.png"
             alt="ANILA spa interior with warm lighting and treatment room"
             fill
             className="object-cover scale-105"
@@ -473,7 +473,7 @@ export function HomePage() {
               <div className="absolute -bottom-4 -left-4 w-28 h-28 bg-terracotta/6 -z-10 hidden sm:block rounded-none" aria-hidden="true" />
               <div className="aspect-[4/5] relative overflow-hidden">
                 <Image
-                  src="/images/spa-experience.png"
+                  src="/spa/images/spa-experience.png"
                   alt="Guest relaxing in ANILA spa lounge"
                   fill
                   className="object-cover"
@@ -523,7 +523,7 @@ export function HomePage() {
               >
                 <div className="aspect-[3/4] relative overflow-hidden">
                   <Image
-                    src={treatment.image || "/images/treatment-room.png"}
+                    src={treatment.image || "/spa/images/treatment-room.png"}
                     alt={treatment.name}
                     fill
                     className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -635,7 +635,7 @@ export function HomePage() {
               <div className="relative">
                 <div className="aspect-[3/4] relative overflow-hidden">
                   <Image
-                    src="/images/relaxation-lounge.png"
+                    src="/spa/images/relaxation-lounge.png"
                     alt="ANILA relaxation lounge"
                     fill
                     className="object-cover"

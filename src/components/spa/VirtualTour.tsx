@@ -15,37 +15,37 @@ interface TourSlide {
 
 const TOUR_SLIDES: TourSlide[] = [
   {
-    src: "/images/hero-interior.png",
+    src: "/spa/images/hero-interior.png",
     alt: "The Reception at ANILA",
     caption: "The Reception",
     description: "A warm welcome awaits. Our reception space sets the tone — warm wood, natural light, and the quiet hum of something about to begin.",
   },
   {
-    src: "/images/treatment-room.png",
+    src: "/spa/images/treatment-room.png",
     alt: "Treatment Suite at ANILA",
     caption: "Treatment Suite",
     description: "Each of our six treatment rooms is designed for privacy and calm. Soft lighting, heated tables, and the faint scent of lemongrass.",
   },
   {
-    src: "/images/relaxation-lounge.png",
+    src: "/spa/images/relaxation-lounge.png",
     alt: "Relaxation Lounge at ANILA",
     caption: "Relaxation Lounge",
     description: "Arrive early, stay after. Our lounge offers herbal tea, warm neck wraps, and a quiet space to let the treatment settle.",
   },
   {
-    src: "/images/building-exterior.png",
+    src: "/spa/images/building-exterior.png",
     alt: "One Bonifacio High Street exterior",
     caption: "Our Location",
     description: "Fifth floor, One Bonifacio High Street, BGC. In the heart of the city, yet a world away once you step inside.",
   },
   {
-    src: "/images/spa-products.png",
+    src: "/spa/images/spa-products.png",
     alt: "Locally sourced spa products",
     caption: "Locally Sourced Products",
     description: "Virgin coconut oil, volcanic clay, medicinal herbs — sourced from Filipino communities and used in every treatment we offer.",
   },
   {
-    src: "/images/bamboo-stones.png",
+    src: "/spa/images/bamboo-stones.png",
     alt: "Warm bamboo and stones used in treatments",
     caption: "Tools of Practice",
     description: "Warm bamboo, basalt stones, and hand-crafted wooden tools. Each chosen for its therapeutic purpose, not its novelty.",

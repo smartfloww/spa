@@ -58,12 +58,12 @@ function FAQItem({ faq, index }: { faq: { question: string; answer: string }; in
 }
 
 const FACILITY_IMAGES: LightboxImage[] = [
-  { src: "/images/treatment-room.png", alt: "Treatment room at ANILA", caption: "Treatment Rooms" },
-  { src: "/images/relaxation-lounge.png", alt: "Relaxation lounge", caption: "Relaxation Lounge" },
-  { src: "/images/building-exterior.png", alt: "One Bonifacio High Street exterior", caption: "Our Location" },
-  { src: "/images/hero-interior.png", alt: "ANILA spa interior", caption: "The Reception" },
-  { src: "/images/spa-products.png", alt: "ANILA locally-sourced spa products", caption: "Locally-Sourced Products" },
-  { src: "/images/bamboo-stones.png", alt: "Warm bamboo and stones", caption: "Tools of Practice" },
+  { src: "/spa/images/treatment-room.png", alt: "Treatment room at ANILA", caption: "Treatment Rooms" },
+  { src: "/spa/images/relaxation-lounge.png", alt: "Relaxation lounge", caption: "Relaxation Lounge" },
+  { src: "/spa/images/building-exterior.png", alt: "One Bonifacio High Street exterior", caption: "Our Location" },
+  { src: "/spa/images/hero-interior.png", alt: "ANILA spa interior", caption: "The Reception" },
+  { src: "/spa/images/spa-products.png", alt: "ANILA locally-sourced spa products", caption: "Locally-Sourced Products" },
+  { src: "/spa/images/bamboo-stones.png", alt: "Warm bamboo and stones", caption: "Tools of Practice" },
 ];
 
 const TIMELINE_ITEMS = [
@@ -133,7 +133,7 @@ export function AboutPage() {
         {/* Full-width image */}
         <div className="aspect-[21/9] sm:aspect-[21/7] relative overflow-hidden">
           <Image
-            src="/images/hero-interior.png"
+            src="/spa/images/hero-interior.png"
             alt="ANILA spa interior"
             fill
             className="object-cover"
@@ -216,7 +216,7 @@ export function AboutPage() {
               <div className="sticky top-32">
                 <div className="aspect-[3/4] relative overflow-hidden mb-8">
                   <Image
-                    src="/images/spa-experience.png"
+                    src="/spa/images/spa-experience.png"
                     alt="Guest experience at ANILA"
                     fill
                     className="object-cover"
